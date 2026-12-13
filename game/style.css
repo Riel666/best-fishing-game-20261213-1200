@@ -1,0 +1,6 @@
+* { box-sizing: border-box; }
+body { margin: 0; background: #10182b; font-family: Georgia, "Times New Roman", serif; }
+#wrap { width: 1280px; margin: 0 auto; padding: 10px 0 6px; }
+#cv { display: block; width: 1280px; height: 800px; border: 3px solid #d9a441; border-radius: 10px; box-shadow: 0 18px 50px rgba(0,0,0,.55); background: #1b2a4a; }
+#hint { color: #e8dcc0; text-align: center; font-size: 15px; padding: 8px 4px 2px; letter-spacing: .02em; }
+#hint b { color: #ffc95e; }
